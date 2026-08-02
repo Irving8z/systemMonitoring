@@ -18,6 +18,7 @@ repositories {
 }
 
 dependencies {
+	implementation("com.github.oshi:oshi-core:6.6.1")
 	implementation("org.springframework.boot:spring-boot-starter-websocket")
 	testImplementation("org.springframework.boot:spring-boot-starter-websocket-test")
 	testRuntimeOnly("org.junit.platform:junit-platform-launcher")
